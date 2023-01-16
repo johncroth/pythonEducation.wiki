@@ -1,35 +1,35 @@
-You have already written statements like `print( "Hola Mundo" )`. This sort of statement
-is called a "function call" or "calling the print function." 
+Ya has escrito sentencias como print( "Hola Mundo" ). Este tipo de declaración se denomina "llamada a función" o "llamada a la función de impresión".
 
-There are two parts to a function call.
-* The name of the function. (Here, `print`)
-* The parameter(s) of the call, which is the part that appears the `()`. (Here,
-there is one parameter: the string `"Hola Mundo"`)
+Hay dos partes en una llamada de función:
 
-If you omit the parameter(s)--that is, you write
+* El nombre de la función. (Aquí, `print`)
+* El(los) parámetro(s) de la llamada, que es la parte en la que aparece el `()`. (Aquí,
+hay un parámetro: la cadena `"Hola Mundo"`)
+
+Si omite los parámetros, es decir, escribe
 ```python
 print
 ```
-then...nothing happens! This maybe a mistake. It is not always easy to see
-this mistake, and maybe you will wonder why your program is not working if you make it.
-However, sometimes it is actually necessary, as we will see later. In any case: remember, 
-the `()` are always needed to actually call the function. 
+entonces... ¡no pasa nada! Esto puede ser un error. No siempre es fácil ver
+este error, y tal vez se pregunte por qué su programa no funciona si lo comete.
+Sin embargo, a veces es realmente necesario, como veremos más adelante. En cualquier caso: recuerda,
+los `()` siempre son necesarios para llamar a la función.
 
-We will learn to write our own functions soon. But for now, we will only use some
-of Python's built-in functions. We laready know `print` (imprimir). Another such function 
-is `input` (entrar).  This function waits for the user to enter a line of text, and 
-then *returns* that text, so you can store in a variable and work with it.
+Pronto aprenderemos a escribir nuestras propias funciones. Pero por ahora, solo usaremos algunos
+de las funciones integradas de Python. Ya conocemos `print` (imprimir). Otra de esas funciones
+es `input` (entrar). Esta función espera a que el usuario ingrese una línea de texto y
+luego *devuelve* ese texto, para que pueda almacenarlo en una variable y trabajar con él.
 ```python
 deUsario = input( "Que tal? " ) 
 print( f"Tu has dicho {deUsario}" )
 ```
 
-Another built-in function that you know is `type( x )` which helps you tell a `str`
-from an `int` from a `float.`
+Otra función integrada que conoces es `type( x )` que te ayuda a decir una `str`
+de un `int` de un `float`.
 
-## Using function from other teams
+## Uso de funciones de otros equipos
 
-Here is a little program:
+Aquí hay un pequeño programa:
 
 ```python
 from turtle import*
@@ -40,19 +40,19 @@ forward( 40 )
 input( "Press <Enter> to quit" )
 ```
 
-Copy this program into a new file and run it. It should draw a couple lines
-on the screen and then wait for you to press <Enter> in the console. 
+Copie este programa en un archivo nuevo y ejecútelo. Debería dibujar un par de líneas.
+en la pantalla y luego espere a que presione <Enter> en la consola.
 
-Python programs will often start with some lines with `import` in them.
-The purpose of `import` lines are to use other functions, ones written by other people at
-other times. In this example, `turtle` (tortuga) here is the name of a group (or package)
-of functions that draw lines in a window by moving an imaginary turtle. One such function
-is `forward` (adelante) that takes one parameter, a certain distance to move. Another is 
-`right` (derecha) which says to rotate a certain number of degrees to the right.
+Los programas de Python a menudo comenzarán con algunas líneas con `import` en ellas.
+El propósito de las líneas `import` es usar otras funciones, las escritas por otras personas en
+otros tiempos. En este ejemplo, `turtle` (tortuga) aquí es el nombre de un grupo (o paquete)
+de funciones que dibujan líneas en una ventana moviendo una tortuga imaginaria. Una de esas funciones
+es `forward` (adelante) que toma un parámetro, una cierta distancia para moverse. Otro es
+`right` (derecha) que dice girar un cierto número de grados a la derecha.
 
-Personally, I have no idea how these functions `forward` and `right` were written;
-I just know their names, what parameters they take, and what they do. And now, you know 
-the same and can use them, too.
+Personalmente, no tengo idea de cómo se escribieron estas funciones `forward` y `right`;
+Solo sé sus nombres, qué parámetros toman y qué hacen. Y ahora, ya sabes
+lo mismo y puede usarlos, también.
 
 
 ## Ing a Esp
@@ -68,18 +68,18 @@ the same and can use them, too.
 usuario lo introduzca muestre por pantalla la cadena ¡Hola &lt;nombre&gt;!, donde &lt;nombre&gt; es
 el nombre que el usuario haya introducido.
 
-1. What is value of the variable `misterio` after running `misterio = print( "¿Qué devuelve esto?" )`
-in a program? Use `print( f"El mysterio es {mysterio}")` to find out. Also find out the type of the 
-value of `misterio`, by using the `type` function.
+1. ¿Cuál es el valor de la variable `misterio` después de ejecutar `misterio = print( "¿Qué devuelve esto?" )`
+en un programa? Usa `print( f"El mysterio es {mysterio}")` para averiguarlo. Averigüe también el tipo de
+valor de `misterio`, usando la función `type`.
 
-2. Write a program that uses turtle graphics to draw a square 80 units long on each side. Create
-a copy of the turtle graphics program above to get started.
+2. Escriba un programa que utilice gráficos de tortugas para dibujar un cuadrado de 80 unidades de largo por cada lado. Crear
+una copia del programa de gráficos de tortugas anterior para comenzar.
 
-2. What does `print( "Gracias", "Thankyou", "Merci" )` do? What about `print()`? 
+2. ¿Qué hace `print( "Gracias", "Thankyou", "Merci" )`? ¿Qué pasa con `print()`? Pruébalo en un programa.
 
-3. In turtle graphics, what does `forward()` do? What about `forward(40, 40)`? 
+3. En gráficos de tortugas, ¿qué hace `forward()`(con cero parametros)? ¿Qué pasa con `forward(40, 40)`? 
+Como siempre, pruébalo en un programa!
 
-1. Write a turtle graphics program that draws a hexagon, a figure with 6 sides.
+1. Escribe un programa de gráficos de tortugas que dibuje un hexágono, una figura con 6 lados.
 
-1. Write a turtle graphics program that draws 4 squares that sit right against each other,
-
+1. Escriba un programa de gráficos de tortugas que dibuje 4 cuadrados que se asienten uno contra el otro.
