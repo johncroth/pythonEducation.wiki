@@ -62,6 +62,11 @@ lo mismo y puede usarlos, también.
 * none = nada
 * NoneType = no es ingles, pero es "el tipo de nada." o algo.
 
+
+## Ver los videos
+
+11. Entrada de datos: https://www.youtube.com/watch?v=WXHiItkIjHU
+
 ## Haz los exercisios
 
 1. Escribir un programa que pregunte el nombre del usuario en la consola y después de que el
