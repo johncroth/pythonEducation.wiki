@@ -1,17 +1,17 @@
-Ya has escrito sentencias como print( "Hola Mundo" ). Este tipo de declaración se denomina "llamada a función" o "llamada a la función de impresión".
+Ya has escrito expreciones como `print( "Hola Mundo" )`. Este tipo de declaración se denomina "llamada a función" o "llamada a la función 'print'".
 
 Hay dos partes en una llamada de función:
 
-* El nombre de la función. (Aquí, `print`)
-* El(los) parámetro(s) de la llamada, que es la parte en la que aparece el `()`. (Aquí,
+* El *nombre* de la función. (Aquí, `print`)
+* Los *parámetros* de la llamada, que es la parte en la que aparece el `()`. (Aquí,
 hay un parámetro: la cadena `"Hola Mundo"`)
 
-Si omite los parámetros, es decir, escribe
+Si omite el parenteses, es decir, escribe
 ```python
 print
 ```
 entonces... ¡no pasa nada! Esto puede ser un error. No siempre es fácil ver
-este error, y tal vez se pregunte por qué su programa no funciona si lo comete.
+este error, y tal vez se pregunte por qué su programa no funciona correctamente.
 Sin embargo, a veces es realmente necesario, como veremos más adelante. En cualquier caso: recuerda,
 los `()` siempre son necesarios para llamar a la función.
 
@@ -37,14 +37,14 @@ from turtle import*
 forward( 40 )
 right( 45 )
 forward( 40 )
-input( "Press <Enter> to quit" )
+input( "Click <Enter> para terminar" )
 ```
 
-Copie este programa en un archivo nuevo y ejecútelo. Debería dibujar un par de líneas.
+Copie este programa en un archivo nuevo y ejecútelo. Debería dibujar un par de líneas 
 en la pantalla y luego espere a que presione <Enter> en la consola.
 
 Los programas de Python a menudo comenzarán con algunas líneas con `import` en ellas.
-El propósito de las líneas `import` es usar otras funciones, las escritas por otras personas en
+El propósito de las líneas `import` ("importar") es usar otras funciones, las escritas por otras personas en
 otros tiempos. En este ejemplo, `turtle` (tortuga) aquí es el nombre de un grupo (o paquete)
 de funciones que dibujan líneas en una ventana moviendo una tortuga imaginaria. Una de esas funciones
 es `forward` (adelante) que toma un parámetro, una cierta distancia para moverse. Otro es
@@ -58,9 +58,11 @@ lo mismo y puede usarlos, también.
 ## Ing a Esp
 * input = entrada
 * from = de 
-* turtle = tortuga. "Turtle graphics" = "Grafics de tortuga" 
+* turtle = tortuga. "Turtle graphics" = "Graficos de tortuga" 
+* forward = adelante
+* right = derecha, como "girar a al derecha."
 * none = nada
-* NoneType = no es ingles, pero es "el tipo de nada." o algo.
+* NoneType = no es ingles, pero es "el tipo de nada," mas o menos. 
 
 
 ## Ver los videos
@@ -70,20 +72,21 @@ lo mismo y puede usarlos, también.
 ## Haz los exercisios
 
 1. Escribir un programa que pregunte el nombre del usuario en la consola y después de que el
-usuario lo introduzca muestre por pantalla la cadena ¡Hola &lt;nombre&gt;!, donde &lt;nombre&gt; es
+usuario lo introduzca muestre por pantalla la cadena `¡Hola <nombre>!`, donde `<nombre>` es
 el nombre que el usuario haya introducido.
 
-1. ¿Cuál es el valor de la variable `misterio` después de ejecutar `misterio = print( "¿Qué devuelve esto?" )`
-en un programa? Usa `print( f"El mysterio es {mysterio}")` para averiguarlo. Averigüe también el tipo de
-valor de `misterio`, usando la función `type`.
+1. ¿Cuál es el valor de la variable `misterio` después de ejecutar 
+`misterio = print( "¿Qué devuelve esto?" )` en un programa? Usa 
+`print( f"El misterio es {misterio}")` para averiguarlo. Averigüe también el tipo de
+valor de `misterio`, usando la función `type`. Pruébalo en un programa. Si hay un error, trate de entender el mensaje.
 
 2. Escriba un programa que utilice gráficos de tortugas para dibujar un cuadrado de 80 unidades de largo por cada lado. Crear
 una copia del programa de gráficos de tortugas anterior para comenzar.
 
-2. ¿Qué hace `print( "Gracias", "Thankyou", "Merci" )`? ¿Qué pasa con `print()`? Pruébalo en un programa.
+2. ¿Qué hace `print( "Gracias", "Thank you", "Merci" )`? ¿Qué pasa con `print()`? Pruébalo en un programa. Si hay error, trate de entender el mensaje.
 
-3. En gráficos de tortugas, ¿qué hace `forward()`(con cero parametros)? ¿Qué pasa con `forward(40, 40)`? 
-Como siempre, pruébalo en un programa!
+3. Con gráficos de tortugas, ¿qué hace `forward()`(con cero parametros)? ¿Qué pasa con `forward(40, 40)`? 
+Como siempre, pruébalo en un programa! Si hay errores, trata de entender el mensaje.
 
 1. Escribe un programa de gráficos de tortugas que dibuje un hexágono, una figura con 6 lados.
 
