@@ -10,12 +10,9 @@ Si omite el parenteses, es decir, escribe
 ```python
 print
 ```
-entonces... ¡no pasa nada! Esto puede ser un error. No siempre es fácil ver
-este error, y tal vez se pregunte por qué su programa no funciona correctamente.
-Sin embargo, a veces es realmente necesario, como veremos más adelante. En cualquier caso: recuerda,
-los `()` siempre son necesarios para llamar a la función.
+entonces... ¡no pasa nada! Los `()` son necesarios cuando quieres ejecutar una función. Esto usualmente es un error, y puede ser dificil de darse cuenta. 
 
-Pronto aprenderemos a escribir nuestras propias funciones. Pero por ahora, solo usaremos algunos
+Pronto aprenderemos a escribir nuestras propias funciones. Pero por ahora, solo usaremos algunas
 de las funciones integradas de Python. Ya conocemos `print` (imprimir). Otra de esas funciones
 es `input` (entrar). Esta función espera a que el usuario ingrese una línea de texto y
 luego *devuelve* ese texto, para que pueda almacenarlo en una variable y trabajar con él.
@@ -43,11 +40,11 @@ input( "Click <Enter> para terminar" )
 Copie este programa en un archivo nuevo y ejecútelo. Debería dibujar un par de líneas 
 en la pantalla y luego espere a que presione <Enter> en la consola.
 
-Los programas de Python a menudo comenzarán con algunas líneas con `import` en ellas.
+Los programas de Python a menudo comenzarán con algunas líneas con `import` en ellas, como este programa.
 El propósito de las líneas `import` ("importar") es usar otras funciones, las escritas por otras personas en
-otros tiempos. En este ejemplo, `turtle` (tortuga) aquí es el nombre de un grupo (o paquete)
+otros tiempos. En este ejemplo, `turtle` (tortuga) es el nombre de un grupo (o *paquete*)
 de funciones que dibujan líneas en una ventana moviendo una tortuga imaginaria. Una de esas funciones
-es `forward` (adelante) que toma un parámetro, una cierta distancia para moverse. Otro es
+es `forward` (adelante) que toma un parámetro, que es una cierta distancia para moverse. Otro es
 `right` (derecha) que dice girar un cierto número de grados a la derecha.
 
 Personalmente, no tengo idea de cómo se escribieron estas funciones `forward` y `right`;
