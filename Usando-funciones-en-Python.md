@@ -17,8 +17,8 @@ de las funciones integradas de Python. Ya conocemos `print` (imprimir). Otra de 
 es `input` (entrar). Esta función espera a que el usuario ingrese una línea de texto y
 luego *devuelve* ese texto, para que pueda almacenarlo en una variable y trabajar con él.
 ```python
-deUsuario = input("Que tal?" ) 
-print( f"Tu has dicho {deUsuario}" )
+de_usuario = input("Que tal?" ) 
+print( f"Tu has dicho {de_usuario}" )
 ```
 
 Otra función integrada que conoces es `type(x)` que te ayuda a decir una `str`
