@@ -1,4 +1,4 @@
-Ya has escrito expreciones como `print( "Hola Mundo" )`. Este tipo de declaración se denomina "llamada a función" o "llamada a la función 'print'".
+Ya has escrito expreciones como `print("Hola Mundo")`. Este tipo de declaración se denomina "llamada a función" o "llamada a la función 'print'".
 
 Hay dos partes en una llamada de función:
 
@@ -17,11 +17,11 @@ de las funciones integradas de Python. Ya conocemos `print` (imprimir). Otra de 
 es `input` (entrar). Esta función espera a que el usuario ingrese una línea de texto y
 luego *devuelve* ese texto, para que pueda almacenarlo en una variable y trabajar con él.
 ```python
-deUsuario = input( "Que tal? " ) 
+deUsuario = input("Que tal?" ) 
 print( f"Tu has dicho {deUsuario}" )
 ```
 
-Otra función integrada que conoces es `type( x )` que te ayuda a decir una `str`
+Otra función integrada que conoces es `type(x)` que te ayuda a decir una `str`
 de un `int` de un `float`.
 
 ## Uso de funciones de otros equipos
@@ -31,14 +31,14 @@ Aquí hay un pequeño programa:
 ```python
 from turtle import*
 
-forward( 40 )
-right( 45 )
-forward( 40 )
-input( "Click <Enter> para terminar" )
+forward(40)
+right(45)
+forward(40)
+input("Click <Enter> para terminar")
 ```
 
 Copie este programa en un archivo nuevo y ejecútelo. Debería dibujar un par de líneas 
-en la pantalla y luego espere a que presione <Enter> en la consola.
+en la pantalla y luego espere a que presione `<Enter>` en la consola.
 
 Los programas de Python a menudo comenzarán con algunas líneas con `import` en ellas, como este programa.
 El propósito de las líneas `import` ("importar") es usar otras funciones, las escritas por otras personas en
@@ -73,14 +73,14 @@ usuario lo introduzca muestre por pantalla la cadena `¡Hola <nombre>!`, donde�
 el nombre que el usuario haya introducido.
 
 1. ¿Cuál es el valor de la variable `misterio` después de ejecutar 
-`misterio = print( "¿Qué devuelve esto?" )` en un programa? Usa 
-`print( f"El misterio es {misterio}")` para averiguarlo. Averigüe también el tipo de
+`misterio = print("¿Qué devuelve esto?")` en un programa? Usa 
+`print(f"El misterio es {misterio}")` para averiguarlo. Averigüe también el tipo de
 valor de `misterio`, usando la función `type`. Pruébalo en un programa. Si hay un error, trate de entender el mensaje.
 
 2. Escriba un programa que utilice gráficos de tortugas para dibujar un cuadrado de 80 unidades de largo por cada lado. Crear
 una copia del programa de gráficos de tortugas anterior para comenzar.
 
-2. ¿Qué hace `print( "Gracias", "Thank you", "Merci" )`? ¿Qué pasa con `print()`? Pruébalo en un programa. Si hay error, trate de entender el mensaje.
+2. ¿Qué hace `print("Gracias", "Thank you", "Merci")`? ¿Qué pasa con `print()`? Pruébalo en un programa. Si hay error, trate de entender el mensaje.
 
 3. Con gráficos de tortugas, ¿qué hace `forward()`(con cero parametros)? ¿Qué pasa con `forward(40, 40)`? 
 Como siempre, pruébalo en un programa! Si hay errores, trata de entender el mensaje.
