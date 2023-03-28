@@ -69,7 +69,8 @@ lo mismo y puede usarlos, también.
 
 ## Ver los videos
 
-Entrada de datos: https://www.youtube.com/watch?v=WXHiItkIjHU
+Si quiere, puede ver: [Entrada de datos](https://www.youtube.com/watch?v=WXHiItkIjHU). Pero 
+me parece no es importante.
 
 ## Haz los ejercicios
 
@@ -96,3 +97,6 @@ Como siempre, pruébalo en un programa! Si hay errores, trata de entender el men
 a necesitar 6 movimientos adelante (con `forward`) y 5 giras con `right`.
 
 7. Escriba un programa ("ejer2_7.py") de gráficos de tortugas que dibuje 4 cuadrados que se asienten uno contra el otro.
+
+8. En "ejer2_8.py" descubre lo que hace la función de Python `len` imprimiendo los valores de: `len("Hola")`, 
+`len("17")` y `len("dieciseite")`. Despues, probe `len(5)`, `len(15.23)`, y `len("")`.
