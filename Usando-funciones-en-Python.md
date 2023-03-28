@@ -81,7 +81,8 @@ el nombre que el usuario haya introducido.
 2. ¿Cuál es el valor de la variable `misterio` después de ejecutar 
 `misterio = print("¿Qué devuelve esto?")` en un programa? Usa 
 `print(f"El misterio es {misterio}")` para averiguarlo. Averigüe también el tipo de
-valor de `misterio`, usando la función `type`. Pruébalo en un programa. Si hay un error, trate de entender el mensaje.
+valor de `misterio`, usando la función `type`. Pruébalo en un programa "ejer2_2.py". Si hay un error, 
+trate de entender el mensaje.
 
 3. Escriba un programa ("ejer2_3.py") que utilice gráficos de tortugas para dibujar un cuadrado de 80 unidades de 
 largo por cada lado. Va a necesitar la primera linea `from turtle import*` y la unltima linea 
