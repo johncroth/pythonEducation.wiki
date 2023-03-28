@@ -1,4 +1,4 @@
-Ya has escrito expreciones como `print("Hola Mundo")`. Este tipo de declaración se denomina "llamada a función" o "llamada a la función 'print'".
+Ya hemos escrito expreciones como `print("Hola Mundo")`. Este tipo de declaración se denomina "llamada a función" o "llamada a la función 'print'".
 
 Hay dos partes en una llamada de función:
 
