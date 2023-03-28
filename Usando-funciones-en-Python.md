@@ -12,6 +12,12 @@ print
 ```
 entonces... ¡no pasa nada! Los `()` son necesarios cuando quieres ejecutar una función. Esto usualmente es un error, y puede ser dificil de darse cuenta. 
 
+Cuando llamas a una función, como en `print( "Hola" )`, Python busca en su memoria el nombre de la función, y
+hace lo que la función dice que haga. Esa función es solo otro montón de código de Python; que es exactamente
+un misterio por el momento, es algo escrito por las personas que escribieron Python en primer lugar. Sin embargo, 
+siempre es el mismo código. Cuando se hace ese trozo de código, Python devuelve
+a la siguiente declaración en su programa y hace lo que dice.
+
 Pronto aprenderemos a escribir nuestras propias funciones. Pero por ahora, solo usaremos algunas
 de las funciones integradas de Python. Ya conocemos `print` (imprimir). Otra de esas funciones
 es `input` (entrar). Esta función espera a que el usuario ingrese una línea de texto y
@@ -22,7 +28,7 @@ print( f"Tu has dicho {de_usuario}" )
 ```
 
 Otra función integrada que conoces es `type(x)` que te ayuda a decir una `str`
-de un `int` de un `float`.
+de un `int` de un `float`. Hay muchas otras tambien.
 
 ## Uso de funciones de otros equipos
 
