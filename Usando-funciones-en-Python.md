@@ -67,30 +67,32 @@ lo mismo y puede usarlos, también.
 * none = nada
 * NoneType = no es ingles, pero es "el tipo de nada," mas o menos. 
 
-
 ## Ver los videos
 
-11. Entrada de datos: https://www.youtube.com/watch?v=WXHiItkIjHU
+Entrada de datos: https://www.youtube.com/watch?v=WXHiItkIjHU
 
 ## Haz los ejercicios
 
-1. Escribir un programa que pregunte el nombre del usuario en la consola y después de que el
+1. Escribir un programa (en el archivo "ejer2_1.py") que pregunte el nombre del usuario en la consola y después de que el
 usuario lo introduzca muestre por pantalla la cadena `¡Hola <nombre>!`, donde `<nombre>` es
 el nombre que el usuario haya introducido.
 
-1. ¿Cuál es el valor de la variable `misterio` después de ejecutar 
+2. ¿Cuál es el valor de la variable `misterio` después de ejecutar 
 `misterio = print("¿Qué devuelve esto?")` en un programa? Usa 
 `print(f"El misterio es {misterio}")` para averiguarlo. Averigüe también el tipo de
 valor de `misterio`, usando la función `type`. Pruébalo en un programa. Si hay un error, trate de entender el mensaje.
 
-2. Escriba un programa que utilice gráficos de tortugas para dibujar un cuadrado de 80 unidades de largo por cada lado. Crear
-una copia del programa de gráficos de tortugas anterior para comenzar.
+3. Escriba un programa ("ejer2_3.py") que utilice gráficos de tortugas para dibujar un cuadrado de 80 unidades de 
+largo por cada lado. Va a necesitar la primera linea `from turtle import*` y la unltima linea 
+`input("Click <Enter> para terminar")` como arriba.
 
-2. ¿Qué hace `print("Gracias", "Thank you", "Merci")`? ¿Qué pasa con `print()`? Pruébalo en un programa. Si hay error, trate de entender el mensaje.
+4. ¿Qué hace `print("Gracias", "Thank you", "Merci")`? ¿Qué pasa con `print()`? Pruébalo en un programa 
+"ejer2_4.py". Si hay error, trate de entender el mensaje.
 
-3. Con gráficos de tortugas, ¿qué hace `forward()`(con cero parametros)? ¿Qué pasa con `forward(40, 40)`? 
+5. Con gráficos de tortugas, ¿qué hace `forward()` (es decir, con cero parametros)? ¿Qué pasa con `forward(40, 40)`? 
 Como siempre, pruébalo en un programa! Si hay errores, trata de entender el mensaje.
 
-1. Escribe un programa de gráficos de tortugas que dibuje un hexágono, una figura con 6 lados.
+6. Escribe un programa ("ejer2_6.py") de gráficos de tortugas que dibuje un hexágono, una figura con 6 lados. Va
+a necesitar 6 movimientos adelante (con `forward`) y 5 giras con `right`.
 
-1. Escriba un programa de gráficos de tortugas que dibuje 4 cuadrados que se asienten uno contra el otro.
+7. Escriba un programa ("ejer2_7.py") de gráficos de tortugas que dibuje 4 cuadrados que se asienten uno contra el otro.
