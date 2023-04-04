@@ -74,30 +74,30 @@ me parece no es importante.
 
 ## Haz los ejercicios
 
-1. Escribir un programa (en el archivo "ejer2_1.py") que pregunte el nombre del usuario en la consola y después de que el
+1. Escribir un programa (en el archivo "usafun2_1.py") que pregunte el nombre del usuario en la consola y después de que el
 usuario lo introduzca muestre por pantalla la cadena `¡Hola <nombre>!`, donde `<nombre>` es
 el nombre que el usuario haya introducido.
 
 2. ¿Cuál es el valor de la variable `misterio` después de ejecutar 
 `misterio = print("¿Qué devuelve esto?")` en un programa? Usa 
 `print(f"El misterio es {misterio}")` para averiguarlo. Averigüe también el tipo de
-valor de `misterio`, usando la función `type`. Pruébalo en un programa "ejer2_2.py". Si hay un error, 
+valor de `misterio`, usando la función `type`. Pruébalo en un programa "usafun2_2.py". Si hay un error, 
 trate de entender el mensaje.
 
-3. Escriba un programa ("ejer2_3.py") que utilice gráficos de tortugas para dibujar un cuadrado de 80 unidades de 
+3. Escriba un programa ("usafun2_3.py") que utilice gráficos de tortugas para dibujar un cuadrado de 80 unidades de 
 largo por cada lado. Va a necesitar la primera linea `from turtle import*` y la unltima linea 
 `input("Click <Enter> para terminar")` como arriba.
 
 4. ¿Qué hace `print("Gracias", "Thank you", "Merci")`? ¿Qué pasa con `print()`? Pruébalo en un programa 
-"ejer2_4.py". Si hay error, trate de entender el mensaje.
+"usafun2_4.py". Si hay error, trate de entender el mensaje.
 
 5. Con gráficos de tortugas, ¿qué hace `forward()` (es decir, con cero parametros)? ¿Qué pasa con `forward(40, 40)`? 
 Como siempre, pruébalo en un programa! Si hay errores, trata de entender el mensaje.
 
-6. Escribe un programa ("ejer2_6.py") de gráficos de tortugas que dibuje un hexágono, una figura con 6 lados. Va
+6. Escribe un programa ("usafun2_6.py") de gráficos de tortugas que dibuje un hexágono, una figura con 6 lados. Va
 a necesitar 6 movimientos adelante (con `forward`) y 5 giras con `right`.
 
-7. Escriba un programa ("ejer2_7.py") de gráficos de tortugas que dibuje 4 cuadrados que se asienten uno contra el otro.
+7. Escriba un programa ("usafun2_7.py") de gráficos de tortugas que dibuje 4 cuadrados que se asienten uno contra el otro.
 
-8. En "ejer2_8.py" descubre lo que hace la función de Python `len` imprimiendo los valores de: `len("Hola")`, 
+8. En "usafun2_8.py" descubre lo que hace la función de Python `len` imprimiendo los valores de: `len("Hola")`, 
 `len("17")` y `len("dieciseite")`. Despues, probe `len(5)`, `len(15.23)`, y `len("")`.
