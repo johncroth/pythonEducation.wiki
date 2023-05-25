@@ -4,7 +4,7 @@
   * Hola Mundo
   * Variables
   * Corriendo programas
-  * `print` y `f"Hola {nombre}``
+  * `print` y `f"Hola {nombre}"`
 2. [Pasos Primeros con Tkinter GUIs](https://gist.github.com/johncroth/88446427426a4a0818ae694de3991fb9)
   * Primero GUI
   * `Tk()` y la raisa ventana
