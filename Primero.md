@@ -1,11 +1,11 @@
 1. `print` para monstrar
-1. Variables para usar valores muchas veces.
-1. `input` para preguntar, variables para guardar
-1. `==` para decidir que es igual
-1. `if` y `else` para eligir que hacer
-1. Variables para contar
-1. Tuples para grupos de cosas
-1. `for` para visitar los elementos de un grupo
+1. Variables para usar valores muchas veces. (Form letters)
+1. `input` para preguntar, variables para guardar (Form letters)
+1. `==` para decidir que es igual (Basic quiz question, printing boolean)
+1. `if` y `else` para eligir que hacer (Basic quiz question, print response; multiple correct answers.)
+1. Variables para contar (keeping score on 3 question quiz)
+1. Tuples para grupos de cosas (hmmm.)
+1. `for` para visitar los elementos de un grupo (n question/answer quiz with score)
 
 
 
