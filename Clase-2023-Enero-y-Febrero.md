@@ -1,4 +1,5 @@
-# Plan del clase
+# Plan del clase NO ESTAMOS USANDO AHORA
+
 
 1. [Pasos Primeros con Python](https://gist.github.com/johncroth/3d1373b53fc08ac4500b5dff9a287584)
   * Hola Mundo
